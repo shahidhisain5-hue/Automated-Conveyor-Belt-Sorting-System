@@ -76,22 +76,5 @@ The system consists of the following sections:
 - Integration of multiple sorting categories.
 - Industrial-scale implementation.
 
-### 10. Project Files
 
-| File | Description |
-|---|---|
-| CodeAlpha_Task3_Automation_System_Report.pdf | Project report |
-| Task3_Automated_Conveyor_System_Diagram.png | System diagram |
-| Task3_Automated_Conveyor_System_Editable.svg | Editable system diagram |
-
-### 11. Conclusion
-This project demonstrates the design of a sensor-based automated conveyor belt sorting system. It explains how sensors, microcontrollers, motors, and actuators can work together to automate material handling operations.
-
-The proposed design provides a foundation for understanding industrial automation and robotics applications.
-
-### 12. Internship Information
-- **Organization:** CodeAlpha
-- **Domain:** Robotics & Automation
-- **Task:** Task 3 – Automation System Design
-- **Project:** Automated Conveyor Belt with Sensor-Based Object Detection and Sorting
 
